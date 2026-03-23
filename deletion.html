@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Deletion | Tooth Kingdom Adventure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Outfit', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-900">
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <img src="logo.png" alt="Logo" class="w-12 h-auto drop-shadow-sm">
+                <span class="font-black text-xl tracking-tight text-slate-800">Tooth Kingdom</span>
+            </div>
+            <nav class="hidden md:flex gap-6 text-sm font-bold">
+                <a href="index.html" class="text-slate-500 hover:text-indigo-600 transition-colors">Privacy Policy</a>
+                <a href="deletion.html" class="text-indigo-600">Data Deletion</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 py-12 md:py-20">
+        <div class="max-w-xl mx-auto">
+            <div class="bg-white rounded-[2.5rem] shadow-xl shadow-slate-200/50 border border-slate-100 overflow-hidden">
+                <div class="bg-gradient-to-br from-red-600 to-rose-700 p-8 text-center text-white">
+                    <div class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4 backdrop-blur-md">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path>
+                        </svg>
+                    </div>
+                    <h1 class="text-3xl font-black mb-2">Data Deletion</h1>
+                    <p class="text-red-100 font-medium">Manage your personal information rights.</p>
+                </div>
+
+                <div class="p-8 space-y-8">
+                    <div class="bg-amber-50 p-6 rounded-[2rem] border border-amber-100 flex gap-4">
+                        <svg class="w-6 h-6 text-amber-600 flex-none mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                        </svg>
+                        <p class="text-sm text-amber-900 font-medium leading-relaxed">
+                            Deleting your account is permanent. All progress, stars, levels, and achievements will be erased from the Kingdom forever.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6 text-slate-600">
+                        <section>
+                            <h2 class="text-lg font-black text-slate-800 mb-3 uppercase tracking-wider">How to Delete</h2>
+                            <p class="mb-4">You can request data deletion through the following methods:</p>
+                            <ul class="space-y-4">
+                                <li class="flex items-start gap-3">
+                                    <span class="w-6 h-6 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-xs font-black flex-none mt-1">1</span>
+                                    <span><strong>In-App:</strong> Go to Settings > Account > Request Deletion.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-6 h-6 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-xs font-black flex-none mt-1">2</span>
+                                    <span><strong>Email:</strong> Send a request to <a href="mailto:delete@toothkingdom.app" class="text-indigo-600 font-bold">delete@toothkingdom.app</a> from your registered email address.</span>
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section class="pt-6 border-t border-slate-100">
+                            <h2 class="text-lg font-black text-slate-800 mb-3 uppercase tracking-wider">What Data is Removed?</h2>
+                            <p class="text-sm">Upon verification, the following data is permanently purged from our servers within 30 days:</p>
+                            <div class="grid grid-cols-2 gap-3 mt-4">
+                                <span class="bg-slate-100 px-3 py-2 rounded-xl text-xs font-bold text-slate-500 flex items-center gap-2">
+                                    <div class="w-1.5 h-1.5 bg-red-400 rounded-full"></div> Profile Info
+                                </span>
+                                <span class="bg-slate-100 px-3 py-2 rounded-xl text-xs font-bold text-slate-500 flex items-center gap-2">
+                                    <div class="w-1.5 h-1.5 bg-red-400 rounded-full"></div> Game Progress
+                                </span>
+                                <span class="bg-slate-100 px-3 py-2 rounded-xl text-xs font-bold text-slate-500 flex items-center gap-2">
+                                    <div class="w-1.5 h-1.5 bg-red-400 rounded-full"></div> Brushing Logs
+                                </span>
+                                <span class="bg-slate-100 px-3 py-2 rounded-xl text-xs font-bold text-slate-500 flex items-center gap-2">
+                                    <div class="w-1.5 h-1.5 bg-red-400 rounded-full"></div> AI Chat History
+                                </span>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="pt-6">
+                        <a href="mailto:delete@toothkingdom.app" class="block w-full py-4 bg-slate-900 hover:bg-black text-white text-center rounded-2xl font-black transition-all transform hover:-translate-y-1 shadow-lg shadow-slate-200">
+                            Send Deletion Request
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="text-center mt-8 text-slate-400 text-xs font-medium">
+                Need help? <a href="mailto:support@toothkingdom.app" class="text-indigo-500 underline">Contact Support</a>
+            </p>
+        </div>
+    </main>
+</body>
+</html>
